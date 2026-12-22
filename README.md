@@ -16,7 +16,7 @@
 
 ---
 
-**SciPlot Studio** 是一款基于 **PyQt5 + Matplotlib + Pandas** 开发的开源科研绘图桌面软件，专为中英文学术期刊（如《岩土工程学报》、Elsevier、Nature、Springer、IEEE 等 SCI 期刊）打造。通过 **4 步极简工作流**，让科研人员无需反复折腾格式，即可从多格式 Excel/CSV 表格一键导出严格符合期刊物理尺寸、字号与排版规范的高清学术图件。
+**SciPlot Studio** 是一款基于 **PyQt5 + Matplotlib + Pandas** 开发的开源科研绘图桌面软件，专为中英文学术期刊（如《岩土工程学报》、Elsevier、Nature、Springer、IEEE 等 SCI 期刊）打造。通过 **4 步极简工作流**，让科研人员无需反复折腾格式，即可从多格式 Excel/CSV 表格一键导出严格符合期刊物理尺寸、字号与排版规范的高清学术图件。欢迎各位提意见完善本软件。
 
 ## 界面与出图预览
 
