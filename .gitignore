@@ -1,0 +1,32 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build & packaging
+build/
+dist/
+*.spec
+
+# Test outputs & temporary artifacts
+tests/_out/
+*.tmp
+*.log
+
+# Local user preferences (generated at runtime)
+user_settings.json
+user_palettes.json
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
